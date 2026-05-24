@@ -1,9 +1,9 @@
-import React from "react";
+import {} from "react";
 
 const Menu = () => {
   return (
     <div className="bg-[#f8f0e6] text-[#4b2a1a] min-h-screen">
-      <section className="max-w-6xl mx-auto px-6 py-20">
+      <section className="max-w-7xl mx-auto px-6 py-20">
         <p className="uppercase text-sm tracking-widest text-[#c47a3f] mb-3">
           Menu
         </p>

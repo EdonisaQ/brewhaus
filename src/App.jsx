@@ -7,6 +7,8 @@ import OurStory from "./pages/OurStory";
 import Visit from "./pages/Visit";
 import Order from "./pages/Order";
 import NotFound from "./pages/NotFound";
+import Footer from "./components/Footer";
+
 
 function App() {
   return (
@@ -21,6 +23,7 @@ function App() {
         <Route path="/order" element={<Order />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
+        <Footer />
     </>
   );
 }

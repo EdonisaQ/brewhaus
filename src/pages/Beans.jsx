@@ -1,183 +1,415 @@
-import React from "react";
+import {} from "react";
 
-const Beans = () => {
+const BeansHeader = () => {
   return (
-    <div className="bg-[#f8f0e6] text-[#4b2a1a] min-h-screen">
-      <section className="max-w-7xl mx-auto px-8 py-20 text-center">
-        <p className="uppercase text-sm tracking-widest text-[#c47a3f]">
-          The Bean Shop
-        </p>
-        <h2 className="text-5xl font-serif font-semibold mt-3">
-          Roasted Friday. <span className="text-[#c47a3f]">In your cup Monday.</span>
-        </h2>
-        <p className="text-lg mt-4 text-[#7b4a2a]">
-          Whole bean or ground to order. Free shipping in the EU on orders over €30.
-        </p>
-      </section>
-
-      <section className="max-w-7xl mx-auto px-8 pb-20 grid md:grid-cols-3 gap-10">
-        <div
-          className="rounded-2xl h-96 bg-cover bg-center flex flex-col justify-end p-6 shadow-md hover:shadow-xl transition-all duration-300"
-          style={{ backgroundImage: "url('/Guji Hambela.jpg')" }}
-        >
-          <div className="bg-black/40 p-5 rounded-xl">
-            <div className="flex justify-between items-center mb-3 text-[#f8f0e6]">
-              <p className="uppercase text-sm">Ethiopia</p>
-              <span className="text-sm border border-[#f8f0e6] rounded-full px-3 py-1">Light</span>
-            </div>
-            <h3 className="text-2xl font-serif mb-2 text-[#f8f0e6]">Guji Hambela</h3>
-            <p className="text-sm italic text-[#f3e8d3] mb-5">jasmine · bergamot · honey</p>
-            <div className="flex justify-between items-center text-[#f8f0e6]">
-              <p className="font-semibold text-lg">€18 / 250g</p>
-              <button className="bg-[#c47a3f] text-[#f8f0e6] px-5 py-2 rounded-full text-sm hover:bg-[#a8642f] transition-colors">Add to bag</button>
-            </div>
-          </div>
-        </div>
-
-        <div
-          className="rounded-2xl h-96 bg-cover bg-center flex flex-col justify-end p-6 shadow-md hover:shadow-xl transition-all duration-300"
-          style={{ backgroundImage: "url('/Finca El Paraíso.jfif')" }}
-        >
-          <div className="bg-black/40 p-5 rounded-xl">
-            <div className="flex justify-between items-center mb-3 text-[#f8f0e6]">
-              <p className="uppercase text-sm">Colombia</p>
-              <span className="text-sm border border-[#f8f0e6] rounded-full px-3 py-1">Medium</span>
-            </div>
-            <h3 className="text-2xl font-serif mb-2 text-[#f8f0e6]">Finca El Paraíso</h3>
-            <p className="text-sm italic text-[#f3e8d3] mb-5">raspberry · cocoa · vanilla</p>
-            <div className="flex justify-between items-center text-[#f8f0e6]">
-              <p className="font-semibold text-lg">€19 / 250g</p>
-              <button className="bg-[#c47a3f] text-[#f8f0e6] px-5 py-2 rounded-full text-sm hover:bg-[#a8642f] transition-colors">Add to bag</button>
-            </div>
-          </div>
-        </div>
-
-        <div
-          className="rounded-2xl h-96 bg-cover bg-center flex flex-col justify-end p-6 shadow-md hover:shadow-xl transition-all duration-300"
-          style={{ backgroundImage: "url('/Nyeri AA.jfif')" }}
-        >
-          <div className="bg-black/40 p-5 rounded-xl">
-            <div className="flex justify-between items-center mb-3 text-[#f8f0e6]">
-              <p className="uppercase text-sm">Kenya</p>
-              <span className="text-sm border border-[#f8f0e6] rounded-full px-3 py-1">Light</span>
-            </div>
-            <h3 className="text-2xl font-serif mb-2 text-[#f8f0e6]">Nyeri AA</h3>
-            <p className="text-sm italic text-[#f3e8d3] mb-5">blackcurrant · grapefruit · brown sugar</p>
-            <div className="flex justify-between items-center text-[#f8f0e6]">
-              <p className="font-semibold text-lg">€21 / 250g</p>
-              <button className="bg-[#c47a3f] text-[#f8f0e6] px-5 py-2 rounded-full text-sm hover:bg-[#a8642f] transition-colors">Add to bag</button>
-            </div>
-          </div>
-        </div>
-
-        <div
-          className="rounded-2xl h-96 bg-cover bg-center flex flex-col justify-end p-6 shadow-md hover:shadow-xl transition-all duration-300"
-          style={{ backgroundImage: "url('/Panama Geisha.jfif')" }}
-        >
-          <div className="bg-black/40 p-5 rounded-xl">
-            <div className="flex justify-between items-center mb-3 text-[#f8f0e6]">
-              <p className="uppercase text-sm">Panama</p>
-              <span className="text-sm border border-[#f8f0e6] rounded-full px-3 py-1">Light</span>
-            </div>
-            <h3 className="text-2xl font-serif mb-2 text-[#f8f0e6]">Panama Geisha</h3>
-            <p className="text-sm italic text-[#f3e8d3] mb-5">jasmine · citrus · floral</p>
-            <div className="flex justify-between items-center text-[#f8f0e6]">
-              <p className="font-semibold text-lg">€25 / 250g</p>
-              <button className="bg-[#c47a3f] text-[#f8f0e6] px-5 py-2 rounded-full text-sm hover:bg-[#a8642f] transition-colors">Add to bag</button>
-            </div>
-          </div>
-        </div>
-
-        <div
-          className="rounded-2xl h-96 bg-cover bg-center flex flex-col justify-end p-6 shadow-md hover:shadow-xl transition-all duration-300"
-          style={{ backgroundImage: "url('/Sumatra Mandheling.jfif')" }}
-        >
-          <div className="bg-black/40 p-5 rounded-xl">
-            <div className="flex justify-between items-center mb-3 text-[#f8f0e6]">
-              <p className="uppercase text-sm">Indonesia</p>
-              <span className="text-sm border border-[#f8f0e6] rounded-full px-3 py-1">Dark</span>
-            </div>
-            <h3 className="text-2xl font-serif mb-2 text-[#f8f0e6]">Sumatra Mandheling</h3>
-            <p className="text-sm italic text-[#f3e8d3] mb-5">earthy · chocolate · spice</p>
-            <div className="flex justify-between items-center text-[#f8f0e6]">
-              <p className="font-semibold text-lg">€20 / 250g</p>
-              <button className="bg-[#c47a3f] text-[#f8f0e6] px-5 py-2 rounded-full text-sm hover:bg-[#a8642f] transition-colors">Add to bag</button>
-            </div>
-          </div>
-          </div>
-        <div
-          className="rounded-2xl h-96 bg-cover bg-center flex flex-col justify-end p-6 shadow-md hover:shadow-xl transition-all duration-300"
-          style={{ backgroundImage: "url('/Colombian Caturra.jfif')" }}
-        >
-          <div className="bg-black/40 p-5 rounded-xl">
-            <div className="flex justify-between items-center mb-3 text-[#f8f0e6]">
-              <p className="uppercase text-sm">Colombia</p>
-              <span className="text-sm border border-[#f8f0e6] rounded-full px-3 py-1">Medium</span>
-            </div>
-            <h3 className="text-2xl font-serif mb-2 text-[#f8f0e6]">Colombian Caturra</h3>
-            <p className="text-sm italic text-[#f3e8d3] mb-5">chocolate · red fruit · balanced acidity</p>
-            <div className="flex justify-between items-center text-[#f8f0e6]">
-              <p className="font-semibold text-lg">€18 / 250g</p>
-              <button className="bg-[#c47a3f] text-[#f8f0e6] px-5 py-2 rounded-full text-sm hover:bg-[#a8642f] transition-colors">
-                Add to bag
-              </button>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section className="max-w-7xl mx-auto bg-[#4b2a1a] text-[#f8f0e6] rounded-2xl px-8 py-16 my-16">
-        <div className="grid md:grid-cols-2 gap-12 items-center">
+ <section className="bg-[#f9f3eb] text-[#3b2f2f] py-24 px-7">
+  <div className="max-w-7xl mx-auto px-7">
+        <div className="flex flex-col md:flex-row md:items-start md:justify-between">
           <div>
-            <p className="uppercase text-sm tracking-widest text-[#d4a97a] mb-3">
-              Subscribe & save 10%
+            <p className="text-sm uppercase tracking-[0.3em] text-[#b46a2a] font-semibold mb-3">
+              Our Beans
             </p>
-            <h2 className="text-4xl font-serif font-semibold mb-6">
-              A roaster's curation, on your schedule.
+            <h2 className="text-5xl md:text-6xl font-serif leading-tight">
+              Every cup starts{" "}
+              <span className="text-[#e58b3c]">at the farm.</span>
             </h2>
-            <p className="text-[#f3e8d3] text-lg leading-relaxed">
-              Tell us how you brew and how often. We send a different lot every
-              delivery so you never get bored.
+          </div>
+          <p className="mt-6 md:mt-0 md:max-w-md text-[#6b5b4b] text-base leading-relaxed">
+            These are the six lots currently on our bar. No webshop, no checkout —
+            just what we're brewing for you this season.
+          </p>
+        </div>
+        <div className="grid grid-cols-2 md:grid-cols-4 border border-[#e0d3c2] rounded-2xl overflow-hidden mt-16">
+          <div className="bg-[#f3e9dc] p-8 text-center border-r border-[#e0d3c2]">
+            <h3 className="text-4xl font-serif">6</h3>
+            <p className="text-sm uppercase tracking-wide text-[#6b5b4b] mt-2">
+              Origins on the bar
             </p>
           </div>
-
-          <div className="space-y-4">
-            <div className="flex justify-between items-center bg-[#5a2f1b] rounded-xl px-6 py-4 hover:bg-[#3a2115] transition-all duration-300">
-              <div>
-                <h3 className="text-lg font-serif">Weekly</h3>
-                <p className="text-sm text-[#d4a97a]">250g</p>
-              </div>
-              <div className="flex items-center space-x-4">
-                <p className="font-semibold">€12.60</p>
-                <button className="bg-[#f8f0e6] text-[#4b2a1a] px-5 py-2 rounded-full font-medium hover:bg-[#d4a97a] transition-colors">Start</button>
-              </div>
+          <div className="bg-[#f3e9dc] p-8 text-center border-r border-[#e0d3c2]">
+            <h3 className="text-4xl font-serif">3</h3>
+            <p className="text-sm uppercase tracking-wide text-[#6b5b4b] mt-2">
+              Countries this season
+            </p>
+          </div>
+          <div className="bg-[#f3e9dc] p-8 text-center border-r border-[#e0d3c2]">
+            <h3 className="text-4xl font-serif">7 days</h3>
+            <p className="text-sm uppercase tracking-wide text-[#6b5b4b] mt-2">
+              From roast to cup
+            </p>
+          </div>
+          <div className="bg-[#f3e9dc] p-8 text-center">
+            <h3 className="text-4xl font-serif">100%</h3>
+            <p className="text-sm uppercase tracking-wide text-[#6b5b4b] mt-2">
+              Specialty-grade (84+)
+            </p>
+          </div>
+        </div>
+        <div className="flex flex-col md:flex-row items-start gap-10 mt-24">
+          <div className="bg-[#f3e9dc] rounded-2xl w-full md:w-1/2 h-[420px] border border-[#e0d3c2] overflow-hidden">
+            <img
+              src="./guji.jpg"
+              alt="Guji Hambela"
+              className="w-full h-full object-cover"
+            />
+          </div>
+          <div className="md:w-1/2">
+            <div className="flex gap-2 mb-3">
+              <span className="px-3 py-1 bg-[#e8dccb] rounded-full text-sm">
+                Ethiopia
+              </span>
+              <span className="px-3 py-1 bg-[#e8dccb] rounded-full text-sm">
+                Guji, Hambela
+              </span>
             </div>
 
-            <div className="flex justify-between items-center bg-[#5a2f1b] rounded-xl px-6 py-4 hover:bg-[#3a2115] transition-all duration-300">
-              <div>
-                <h3 className="text-lg font-serif">Bi-weekly</h3>
-                <p className="text-sm text-[#d4a97a]">500g</p>
-              </div>
-              <div className="flex items-center space-x-4">
-                <p className="font-semibold">€21.60</p>
-                <button className="bg-[#f8f0e6] text-[#4b2a1a] px-5 py-2 rounded-full font-medium hover:bg-[#d4a97a] transition-colors">Start</button>
-              </div>
+            <h3 className="text-4xl font-serif mb-4">Guji Hambela</h3>
+
+            <div className="flex gap-2 mb-5">
+              {["jasmine", "bergamot", "honey"].map((note) => (
+                <span
+                  key={note}
+                  className="px-3 py-1 bg-[#f3e9dc] rounded-full text-sm text-[#b46a2a]"
+                >
+                  {note}
+                </span>
+              ))}
             </div>
 
-            <div className="flex justify-between items-center bg-[#5a2f1b] rounded-xl px-6 py-4 hover:bg-[#3a2115] transition-all duration-300">
+            <p className="text-[#6b5b4b] mb-6 leading-relaxed">
+              Picked by hand at the Hambela washing station and dried on raised
+              African beds. It's the cup we hand to anyone tasting specialty coffee
+              for the first time.
+            </p>
+
+            <div className="grid grid-cols-2 gap-y-4 text-sm">
               <div>
-                <h3 className="text-lg font-serif">Monthly</h3>
-                <p className="text-sm text-[#d4a97a]">1kg</p>
+                <p className="font-semibold">Altitude</p>
+                <p>1,950 - 2,100m</p>
               </div>
-              <div className="flex items-center space-x-4">
-                <p className="font-semibold">€34.20</p>
-                <button className="bg-[#f8f0e6] text-[#4b2a1a] px-5 py-2 rounded-full font-medium hover:bg-[#d4a97a] transition-colors">Start</button>
+              <div>
+                <p className="font-semibold">Process</p>
+                <p>Natural</p>
+              </div>
+
+              <div>
+                <p className="font-semibold">Variety</p>
+                <p>Heirloom</p>
+              </div>
+
+              <div>
+                <p className="font-semibold">On the bar as</p>
+                <p>Our signature filter&pour-over</p>
               </div>
             </div>
           </div>
         </div>
-      </section>
+<div className="flex flex-col md:flex-row-reverse items-start gap-10 mt-24">
+  <div className="bg-[#f3e9dc] rounded-2xl w-full md:w-1/2 h-[420px] border border-[#e0d3c2] overflow-hidden">
+    <img
+      src="./Finca El Paraíso.jpg"
+      alt="Finca El Paraíso"
+      className="w-full h-full object-cover"
+    />
+  </div>
+
+  <div className="md:w-1/2">
+    <div className="flex gap-2 mb-3">
+      <span className="px-3 py-1 bg-[#e8dccb] rounded-full text-sm">
+        Colombia
+      </span>
+      <span className="px-3 py-1 bg-[#e8dccb] rounded-full text-sm">
+        Cauca, El Paraíso
+      </span>
     </div>
+
+    <h3 className="text-4xl font-serif mb-4">Finca El Paraíso</h3>
+
+    <div className="flex gap-2 mb-5">
+      {["raspberry", "cocoa", "vanilla"].map((note) => (
+        <span
+          key={note}
+          className="px-3 py-1 bg-[#f3e9dc] rounded-full text-sm text-[#b46a2a]"
+        >
+          {note}
+        </span>
+      ))}
+    </div>
+
+    <p className="text-[#6b5b4b] mb-6 leading-relaxed">
+      Diego Bermúdez ferments this lot in sealed tanks for 70+ hours. The result
+      is a syrupy espresso with enough body to cut through steamed milk.
+    </p>
+
+    <div className="grid grid-cols-2 gap-y-4 text-sm">
+      <div>
+        <p className="font-semibold">Altitude</p>
+        <p>1,750m</p>
+      </div>
+      <div>
+        <p className="font-semibold">Process</p>
+        <p>Double anaerobic washed</p>
+      </div>
+      <div>
+        <p className="font-semibold">Variety</p>
+        <p>Castillo</p>
+      </div>
+      <div>
+        <p className="font-semibold">On the bar as</p>
+        <p>Espresso base for our flat whites&lattes</p>
+      </div>
+    </div>
+  </div>
+</div>
+        <div className="flex flex-col md:flex-row items-start gap-10 mt-24">
+          <div className="bg-[#f3e9dc] rounded-2xl w-full md:w-1/2 h-[420px] border border-[#e0d3c2] overflow-hidden">
+            <img
+              src="./Nyeri AA.jfif"
+              alt="Guji Hambela"
+              className="w-full h-full object-cover"
+            />
+          </div>
+          <div className="md:w-1/2">
+            <div className="flex gap-2 mb-3">
+              <span className="px-3 py-1 bg-[#e8dccb] rounded-full text-sm">
+               Kenya Nyeri, 
+              </span>
+              <span className="px-3 py-1 bg-[#e8dccb] rounded-full text-sm">
+                Karatina
+              </span>
+            </div>
+
+            <h3 className="text-4xl font-serif mb-4">Nyeri AA</h3>
+
+            <div className="flex gap-2 mb-5">
+              {["blackcurrant", "grapefruit", "brown sugar"].map((note) => (
+                <span
+                  key={note}
+                  className="px-3 py-1 bg-[#f3e9dc] rounded-full text-sm text-[#b46a2a]"
+                >
+                  {note}
+                </span>
+              ))}
+            </div>
+
+            <p className="text-[#6b5b4b] mb-6 leading-relaxed">
+             Bright, juicy and unapologetically loud — the bean we reach for when we want to remind ourselves what coffee can do.
+            </p>
+
+            <div className="grid grid-cols-2 gap-y-4 text-sm">
+              <div>
+                <p className="font-semibold">Altitude</p>
+                <p>1,800 m</p>
+              </div>
+              <div>
+                <p className="font-semibold">Process</p>
+                <p>Washed</p>
+              </div>
+
+              <div>
+                <p className="font-semibold">Variety</p>
+                <p>SL28 · SL34</p>
+              </div>
+
+              <div>
+                <p className="font-semibold">On the bar as</p>
+                <p>Saturday guest filter on the V60</p>
+              </div>
+            </div>
+          </div>
+        </div>
+<div className="flex flex-col md:flex-row-reverse items-start gap-10 mt-24">
+  <div className="bg-[#f3e9dc] rounded-2xl w-full md:w-1/2 h-[420px] border border-[#e0d3c2] overflow-hidden">
+    <img
+      src="./Fazenda Santa Inês.jpg"
+      alt="Fazenda Santa Inês"
+      className="w-full h-full object-cover"
+    />
+  </div>
+  <div className="md:w-1/2">
+    <div className="flex gap-2 mb-3">
+      <span className="px-3 py-1 bg-[#e8dccb] rounded-full text-sm">
+        Brazil
+      </span>
+      <span className="px-3 py-1 bg-[#e8dccb] rounded-full text-sm">
+        Sul de Minas
+      </span>
+    </div>
+
+    <h3 className="text-4xl font-serif mb-4">Fazenda Santa Inês</h3>
+
+    <div className="flex gap-2 mb-5">
+      {["milk chocolate", "hazelnut", "caramel"].map((note) => (
+        <span
+          key={note}
+          className="px-3 py-1 bg-[#f3e9dc] rounded-full text-sm text-[#b46a2a]"
+        >
+          {note}
+        </span>
+      ))}
+    </div>
+
+    <p className="text-[#6b5b4b] mb-6 leading-relaxed">
+      Soft, sweet and dependable. It rounds out our blend and gives every cortado
+      that nutty, caramel finish you remember.
+    </p>
+
+    <div className="grid grid-cols-2 gap-y-4 text-sm">
+      <div>
+        <p className="font-semibold">Altitude</p>
+        <p>1,150 m</p>
+      </div>
+      <div>
+        <p className="font-semibold">Process</p>
+        <p>Pulped natural</p>
+      </div>
+      <div>
+        <p className="font-semibold">Variety</p>
+        <p>Yellow Bourbon</p>
+      </div>
+      <div>
+        <p className="font-semibold">On the bar as</p>
+        <p>Backbone of our house espresso blend</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+        <div className="flex flex-col md:flex-row items-start gap-10 mt-24">
+          <div className="bg-[#f3e9dc] rounded-2xl w-full md:w-1/2 h-[420px] border border-[#e0d3c2] overflow-hidden">
+            <img
+              src="./Huehue · La Esperanza.jpg"
+              alt="Guji Hambela"
+              className="w-full h-full object-cover"
+            />
+          </div>
+          <div className="md:w-1/2">
+            <div className="flex gap-2 mb-3">
+              <span className="px-3 py-1 bg-[#e8dccb] rounded-full text-sm">
+             Guatemala
+
+              </span>
+              <span className="px-3 py-1 bg-[#e8dccb] rounded-full text-sm">
+                Huehuetenango
+              </span>
+            </div>
+
+            <h3 className="text-4xl font-serif mb-4">Huehue · La Esperanza</h3>
+
+            <div className="flex gap-2 mb-5">
+              {["orange peel", "apricot", "toffee"].map((note) => (
+                <span
+                  key={note}
+                  className="px-3 py-1 bg-[#f3e9dc] rounded-full text-sm text-[#b46a2a]"
+                >
+                  {note}
+                </span>
+              ))}
+            </div>
+
+            <p className="text-[#6b5b4b] mb-6 leading-relaxed">
+             A clean, gentle cup with stone-fruit sweetness. The reason our 8am drip tastes nothing like the office stuff.
+
+
+            </p>
+
+            <div className="grid grid-cols-2 gap-y-4 text-sm">
+              <div>
+                <p className="font-semibold">Altitude</p>
+                <p>1,950 - 2,100m</p>
+              </div>
+              <div>
+                <p className="font-semibold">Process</p>
+                <p>Natural</p>
+              </div>
+
+              <div>
+                <p className="font-semibold">Variety</p>
+                <p>Heirloom</p>
+              </div>
+
+              <div>
+                <p className="font-semibold">On the bar as</p>
+                <p>Our signature filter&pour-over</p>
+              </div>
+            </div>
+          </div>
+        </div>
+<div className="flex flex-col md:flex-row-reverse items-start gap-10 mt-24">
+  <div className="bg-[#f3e9dc] rounded-2xl w-full md:w-1/2 h-[420px] border border-[#e0d3c2] overflow-hidden">
+    <img
+      src="./Linden Blend.jfif"
+      alt="Fazenda Santa Inês"
+      className="w-full h-full object-cover"
+    />
+  </div>
+
+  <div className="md:w-1/2">
+    <div className="flex gap-2 mb-3">
+      <span className="px-3 py-1 bg-[#e8dccb] rounded-full text-sm">
+       House Blend
+      </span>
+      <span className="px-3 py-1 bg-[#e8dccb] rounded-full text-sm">
+      
+Brazil + Colombia + Ethiopia
+      </span>
+    </div>
+
+    <h3 className="text-4xl font-serif mb-4">Linden Blend</h3>
+
+    <div className="flex gap-2 mb-5">
+      {["dark chocolate", "almond", "plum"].map((note) => (
+        <span
+          key={note}
+          className="px-3 py-1 bg-[#f3e9dc] rounded-full text-sm text-[#b46a2a]"
+        >
+          {note}
+        </span>
+      ))}
+    </div>
+
+    <p className="text-[#6b5b4b] mb-6 leading-relaxed">
+      Soft, sweet and dependable. It rounds out our blend and gives every cortado
+      that nutty, caramel finish you remember.
+    </p>
+
+    <div className="grid grid-cols-2 gap-y-4 text-sm">
+      <div>
+        <p className="font-semibold">Altitude</p>
+        <p>1,150 m</p>
+      </div>
+      <div>
+        <p className="font-semibold">Process</p>
+        <p>Pulped natural</p>
+      </div>
+      <div>
+        <p className="font-semibold">Variety</p>
+        <p>Yellow Bourbon</p>
+      </div>
+      <div>
+        <p className="font-semibold">On the bar as</p>
+        <p>Backbone of our house espresso blend</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div className="bg-[#4b2618] text-[#f9f3eb] rounded-2xl py-12 px-6 md:px-24 mt-16 text-center">
+  <p className="uppercase tracking-[0.2em] text-xs mb-4 text-[#d9c3b3]">
+    A Note from the Roaster
+  </p>
+  <h3 className="text-2xl md:text-3xl font-serif leading-relaxed mb-4">
+    We choose lots that taste like where they grew up — and we roast them so you
+    can taste it too.
+  </h3>
+  <p className="text-[#d9c3b3] text-sm leading-relaxed max-w-2xl mx-auto">
+    Beans rotate with the harvest. Come back in a season and the bar will look
+    different — that's the whole point.
+  </p>
+</div>
+
+      </div>
+    </section>
   );
 };
 
-export default Beans;
+export default BeansHeader;

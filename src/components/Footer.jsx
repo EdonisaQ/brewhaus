@@ -1,89 +1,65 @@
 import {} from "react";
-import { NavLink } from "react-router-dom";
+import { Link } from "react-router-dom";
 
-export default function Footer() {
+const Footer = () => {
   return (
-    <footer className="bg-[#020C1B] text-white py-8 border-t border-gray-800 rounded-t-3xl">
-      <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-6 text-center md:text-left">
-        <div className="rounded-xl p-4">
-          <div className="flex items-center justify-center md:justify-start gap-2 mb-3">
-            <img
-              src="images.png"
-              alt="Unity Tech HUB classroom"
-              className="w-14 h-14 sm:w-16 sm:h-16 rounded-full"
-            />
-            <h2 className="text-lg font-bold">
-              Unity Tech <span className="text-green-400">HUB</span>
-            </h2>
+    <footer className="bg-[#f3e9dc] text-[#3b2f2f] pt-20 pb-10 border-t border-[#e0d3c2]">
+      <div className="max-w-7xl mx-auto px-7 grid md:grid-cols-4 gap-12">
+        <div>
+          <div className="flex items-center gap-3 mb-4">
+            <div className="bg-[#4b2a1a] text-[#f8f0e6] w-8 h-8 rounded-full flex items-center justify-center font-serif text-lg">
+              b
+            </div>
+            <h2 className="text-xl font-serif font-semibold">brewhaus</h2>
           </div>
-          <p className="text-gray-400 text-sm mb-4 leading-relaxed">
-            Learn today. Lead tomorrow. A tech school and coworking community
-            in Vushtrri, empowering the next generation of builders.
+          <p className="text-sm leading-relaxed text-[#6b5b4b]">
+            Small-batch specialty coffee, roasted in-house. Served with care since 2014.
           </p>
-          <div className="flex justify-center md:justify-start gap-3 text-gray-400 text-sm">
-            <span className="hover:text-green-400 transition">IG</span>
-            <span className="hover:text-green-400 transition">FB</span>
-            <span className="hover:text-green-400 transition">TT</span>
-            <span className="hover:text-green-400 transition">GH</span>
+        </div>
+        <div>
+          <p className="uppercase text-xs tracking-widest text-[#b46a2a] mb-3">Visit</p>
+          <p className="text-sm leading-relaxed">
+            14 Linden Ave, Berlin <br />
+            Mon-Fri · 7am-7pm <br />
+            Sat-Sun · 8am-6pm
+          </p>
+        </div>
+        <div>
+          <p className="uppercase text-xs tracking-widest text-[#b46a2a] mb-3">Explore</p>
+          <ul className="space-y-2 text-sm">
+            <li><Link to="/menu" className="hover:text-[#b46a2a] transition">Menu</Link></li>
+            <li><Link to="/beans" className="hover:text-[#b46a2a] transition">Beans & Subscriptions</Link></li>
+            <li><Link to="/our-story" className="hover:text-[#b46a2a] transition">Our Story</Link></li>
+            <li><Link to="/visit" className="hover:text-[#b46a2a] transition">Contact</Link></li>
+          </ul>
+        </div>
+        <div>
+          <p className="uppercase text-xs tracking-widest text-[#b46a2a] mb-3">Newsletter</p>
+          <p className="text-sm text-[#6b5b4b] mb-4">
+            New roasts, tasting notes, slow Sunday brews.
+          </p>
+          <div className="flex items-center rounded-full overflow-hidden border border-[#e0d3c2]">
+            <input
+              type="email"
+              placeholder="you@inbox.com"
+              className="flex-1 px-4 py-2 bg-[#f3e9dc] text-[#3b2f2f] focus:outline-none"
+            />
+            <button className="bg-[#4b2a1a] text-[#f8f0e6] px-5 py-2 text-sm font-medium hover:bg-[#3a2115] transition">
+              Join
+            </button>
           </div>
-        </div>
-        <div className="rounded-xl p-4">
-          <h3 className="text-green-400 font-semibold mb-2 text-sm">Explore</h3>
-   
-
-<ul className="space-y-1 text-gray-300 text-sm">
-  <li>
-    <NavLink to="/" className="hover:text-green-400 transition">
-      Home
-    </NavLink>
-  </li>
-  <li>
-    <NavLink to="/AboutUs" className="hover:text-green-400 transition">
-      About
-    </NavLink>
-  </li>
-  <li>
-    <NavLink to="/Trainings" className="hover:text-green-400 transition">
-      Trainings
-    </NavLink>
-  </li>
-  <li>
-    <NavLink to="/OurTeam" className="hover:text-green-400 transition">
-      Coworking
-    </NavLink>
-  </li>
-  <li>
-    <NavLink to="/Contact" className="hover:text-green-400 transition">
-      Contact
-    </NavLink>
-  </li>
-</ul>
-
-        </div>
-        <div className="rounded-xl p-4">
-          <h3 className="text-green-400 font-semibold mb-2 text-sm">Visit us</h3>
-          <p className="text-gray-300 text-sm">Rruga Dëshmorët e Kombit</p>
-          <p className="text-gray-300 text-sm">Vushtrri 42000, Kosovo</p>
-          <p className="text-gray-300 text-sm mt-2">Mon-Fri : 09:00 - 19:00</p>
-          <p className="text-gray-300 text-sm">Sat : 10:00 - 14:00</p>
-        </div>
-        <div className="rounded-xl p-4">
-          <h3 className="text-green-400 font-semibold mb-2 text-sm">Contact</h3>
-          <p className="text-gray-300 text-sm">+383 48 235 166</p>
-          <p className="text-gray-300 text-sm">unitytechhub.com</p>
         </div>
       </div>
-
-      <div className="h-[1px] bg-gradient-to-r from-transparent via-green-400 to-transparent my-6 rounded-full"></div>
-      <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center text-gray-500 text-xs rounded-b-2xl">
-        <p>
-          © 2026 Unity Tech HUB. Crafted with <span className="text-green-400">💻</span> in Vushtrri.
-        </p>
-        <p className="flex items-center gap-2 mt-2 md:mt-0">
-          <span className="text-green-400 text-base">●</span> Enrollments open for the next cohort
-        </p>
+      <div className="max-w-7xl mx-auto px-7 mt-12 flex flex-col md:flex-row justify-between items-center text-sm text-[#6b5b4b] border-t border-[#e0d3c2] pt-6">
+        <p>2026 Brewhaus Coffee Roasters</p>
+        <div className="flex gap-6 mt-4 md:mt-0">
+          <Link to="/instagram" className="hover:text-[#b46a2a] transition">Instagram</Link>
+          <Link to="/privacy" className="hover:text-[#b46a2a] transition">Privacy</Link>
+          <Link to="/terms" className="hover:text-[#b46a2a] transition">Terms</Link>
+        </div>
       </div>
     </footer>
   );
-}
+};
 
+export default Footer;

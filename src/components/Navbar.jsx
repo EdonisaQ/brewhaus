@@ -6,7 +6,7 @@ const Navbar = () => {
 
   useEffect(() => {
     const handleScroll = () => {
-      setScrolled(window.scrollY > 50); // kur scrollon më shumë se 50px
+      setScrolled(window.scrollY > 50); 
     };
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
@@ -21,7 +21,6 @@ const Navbar = () => {
       }`}
     >
       <div className="flex items-center justify-between max-w-7xl mx-auto px-8 py-4">
-        {/* Logo */}
         <Link to="/" className="flex items-center space-x-3">
           <div className="w-8 h-8 bg-[#4b2a1a] rounded-full flex items-center justify-center text-[#f8f0e6] font-serif text-lg">
             b
@@ -30,8 +29,6 @@ const Navbar = () => {
             brewhaus
           </span>
         </Link>
-
-        {/* Navigation */}
         <ul className="flex space-x-10 text-[#4b2a1a] font-medium">
           <li>
             <Link
@@ -66,8 +63,6 @@ const Navbar = () => {
             </Link>
           </li>
         </ul>
-
-        {/* Button */}
         <Link to="/order">
           <button className="bg-[#4b2a1a] text-[#f8f0e6] font-semibold px-6 py-2 rounded-full hover:bg-[#3a2115] transition-colors">
             Order ahead

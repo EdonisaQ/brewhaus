@@ -1,10 +1,11 @@
-import React from "react";
+import {} from "react";
 import ScrollingBanner from "../components/ScrollingBanner";
 import { Link } from "react-router-dom";
 const Home = () => {
   return (
-    <div className="bg-[#f8f0e6] text-[#4b2a1a]">
-      <section className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center px-8 py-16">
+    <div className="bg-[#f8f0e6] text-[#4b2a1a] min-h-screen flex flex-col">
+
+      <section className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center px-10 py-12">
         <div>
           <div className="inline-flex items-center bg-[#f3e8d3] text-[#4b2a1a] text-sm px-3 py-1 rounded-full mb-6">
             <span className="w-2 h-2 bg-[#c47a3f] rounded-full mr-2"></span>
@@ -151,7 +152,7 @@ const Home = () => {
       </p>
     </div>
 
-    <div className="space-y-4">
+    <div className="space-y-3">
       <div className="flex justify-between items-center bg-[#f8f0e6] border border-[#e5d8c9] rounded-xl px-6 py-4 transition-all duration-300 hover:shadow-lg hover:-translate-y-1 hover:bg-[#f3e8d3]">
         <div>
           <h3 className="text-lg font-serif">Weekly</h3>
@@ -190,6 +191,8 @@ const Home = () => {
         </div>
       </div>
     </div>
+    <div className="mb-24"></div>
+
   </div>
 </section>
 
