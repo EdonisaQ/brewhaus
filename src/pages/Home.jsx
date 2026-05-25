@@ -52,14 +52,15 @@ const Home = () => {
 </div>
         </div>
       </section>
+<section className="max-w-7xl mx-auto px-10 py-16">
 
-<section className="max-w-7xl mx-auto px-8 py-16">
-  <div className="mb-10">
-    <p className="uppercase text-sm tracking-widest text-[#7b4a2a]">
-      House Favorites
-    </p>
-    <h2 className="text-5xl font-serif font-semibold">What people order</h2>
-  </div>
+ <div className="mb-10 text-center">
+  <p className="uppercase text-sm tracking-widest text-[#7b4a2a]">
+    House Favorites
+  </p>
+  <h2 className="text-5xl font-serif font-semibold">What people order</h2>
+</div>
+
 
   <div className="grid md:grid-cols-3 gap-8">
     <div className="rounded-2xl bg-gradient-to-br from-[#f8f0e6] to-[#f3e8d3] border border-[#e5d8c9] p-6 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
@@ -161,7 +162,7 @@ const Home = () => {
         <div className="text-right">
           <p className="font-semibold text-[#4b2a1a]">250g · €14</p>
           <a href="/beans" className="text-sm underline text-[#7b4a2a] hover:text-[#c47a3f]">
-            Choose -
+           See here
           </a>
         </div>
       </div>
@@ -173,7 +174,7 @@ const Home = () => {
         <div className="text-right">
           <p className="font-semibold">500g · €24</p>
           <a href="/beans" className="text-sm underline hover:text-[#d4a97a]">
-            Choose -
+          See here
           </a>
         </div>
       </div>
@@ -186,7 +187,7 @@ const Home = () => {
         <div className="text-right">
           <p className="font-semibold text-[#4b2a1a]">1kg · €38</p>
           <a href="/beans" className="text-sm underline text-[#7b4a2a] hover:text-[#c47a3f]">
-            Choose -
+           See here
           </a>
         </div>
       </div>

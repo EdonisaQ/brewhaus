@@ -22,7 +22,7 @@ const OurStory = () => {
     <section className="max-w-7xl mx-auto px-7 pb-20">
   <div className="rounded-2xl overflow-hidden h-[480px] border border-[#e5d8c9]">
     <img
-      src="/girl.webp"
+      src="/farm.avif"
       alt="Cafe interior"
       className="w-full h-full object-cover"
     />
